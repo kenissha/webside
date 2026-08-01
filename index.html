@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0a0a0f" />
+  <meta name="description" content="Rıfat Öztürk - Yazılım Geliştirici Portfolyo" />
+  <title>Rıfat Öztürk | Portfolyo</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Pixelify+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Loader -->
+  <div id="loader" class="loader" aria-hidden="true">
+    <svg class="loader__logo" viewBox="0 0 100 100">
+      <circle cx="50" cy="50" r="42" fill="none" stroke="currentColor" stroke-width="6"/>
+      <text x="50" y="50" fill="currentColor" class="logo-letter"
+            text-anchor="middle" dominant-baseline="central">R</text>
+    </svg>
+    <p class="loader__name">Rıfat Öztürk</p>
+    <p class="loader__role" data-tr="YAZILIM GELİŞTİRİCİ" data-en="SOFTWARE DEVELOPER">YAZILIM GELİŞTİRİCİ</p>
+    <div class="loader__bar"><span class="loader__bar-fill"></span></div>
+  </div>
+
+  <div class="noise-overlay" aria-hidden="true"></div>
+
+  <!-- Fixed side decorations -->
+  <div class="side side--left" aria-hidden="true">
+    <ul class="side__socials">
+      <li><a href="https://github.com/kenissha" target="_blank" rel="noreferrer noopener" aria-label="GitHub">
+        <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.76.12 3.05.74.8 1.18 1.83 1.18 3.09 0 4.43-2.69 5.4-5.25 5.69.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.67.8.56A10.52 10.52 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
+      </a></li>
+      <li><a href="https://www.linkedin.com/in/rifatozturk061/" target="_blank" rel="noreferrer noopener" aria-label="LinkedIn">
+        <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg>
+      </a></li>
+      <li><a href="mailto:rifatozturk061@gmail.com" aria-label="E-posta">
+        <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M2 5.5A2.5 2.5 0 0 1 4.5 3h15A2.5 2.5 0 0 1 22 5.5v13a2.5 2.5 0 0 1-2.5 2.5h-15A2.5 2.5 0 0 1 2 18.5v-13Zm2.2-.3 7.3 6.15a.75.75 0 0 0 .96 0L19.8 5.2a.6.6 0 0 0-.4-.7H4.6a.6.6 0 0 0-.4.7Z"/></svg>
+      </a></li>
+    </ul>
+  </div>
+
+  <div class="side side--right" aria-hidden="true">
+    <a class="side__email" href="mailto:rifatozturk061@gmail.com">rifatozturk061@gmail.com</a>
+  </div>
+
+  <!-- Nav -->
+  <header class="nav" id="top">
+    <a href="#top" class="nav__logo" aria-label="Ana sayfa">
+      <svg viewBox="0 0 100 100">
+        <circle cx="50" cy="50" r="42" fill="none" stroke="currentColor" stroke-width="7"/>
+        <text x="50" y="50" fill="currentColor" class="logo-letter"
+              text-anchor="middle" dominant-baseline="central">R</text>
+      </svg>
+    </a>
+    <nav class="nav__links">
+      <ol>
+        <li><a href="#about"><span>01.</span> <span data-tr="Hakkımda" data-en="About">Hakkımda</span></a></li>
+        <li><a href="#focus"><span>02.</span> <span data-tr="Uzmanlık" data-en="Focus">Uzmanlık</span></a></li>
+        <li><a href="#projects"><span>03.</span> <span data-tr="Projeler" data-en="Projects">Projeler</span></a></li>
+        <li><a href="#apps"><span>04.</span> <span data-tr="Mobil" data-en="Mobile">Mobil</span></a></li>
+        <li><a href="#contact"><span>05.</span> <span data-tr="İletişim" data-en="Contact">İletişim</span></a></li>
+      </ol>
+      <div class="nav__utils">
+        <a class="btn btn--ghost btn--sm" id="cvBtn" href="assets/cv.pdf" target="_blank" rel="noreferrer noopener">
+          CV
+          <svg viewBox="0 0 24 24" width="13" height="13"><path fill="none" stroke="currentColor" stroke-width="2" d="M10 14 20 4M20 4h-6M20 4v6M19 13v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+        </a>
+        <div class="lang-switch" role="group" aria-label="Dil seçimi">
+          <button type="button" class="lang-switch__btn is-active" data-lang="tr">TR</button>
+          <button type="button" class="lang-switch__btn" data-lang="en">EN</button>
+        </div>
+      </div>
+    </nav>
+    <button class="nav__burger" id="burger" aria-label="Menüyü aç" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <ol>
+      <li><a href="#about"><span>01.</span> <span data-tr="Hakkımda" data-en="About">Hakkımda</span></a></li>
+      <li><a href="#focus"><span>02.</span> <span data-tr="Uzmanlık" data-en="Focus">Uzmanlık</span></a></li>
+      <li><a href="#projects"><span>03.</span> <span data-tr="Projeler" data-en="Projects">Projeler</span></a></li>
+      <li><a href="#apps"><span>04.</span> <span data-tr="Mobil" data-en="Mobile">Mobil</span></a></li>
+      <li><a href="#contact"><span>05.</span> <span data-tr="İletişim" data-en="Contact">İletişim</span></a></li>
+    </ol>
+    <div class="mobile-menu__utils">
+      <a class="btn btn--ghost" href="assets/cv.pdf" target="_blank" rel="noreferrer noopener">CV</a>
+      <div class="lang-switch" role="group" aria-label="Dil seçimi">
+        <button type="button" class="lang-switch__btn is-active" data-lang="tr">TR</button>
+        <button type="button" class="lang-switch__btn" data-lang="en">EN</button>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="hero__content">
+        <p class="hero__pretitle reveal" data-tr="Merhaba, ben" data-en="Hi, I'm">Merhaba, ben</p>
+        <h1 class="hero__title reveal">Rıfat Öztürk<span class="dot">.</span></h1>
+        <h2 class="hero__subtitle reveal" data-tr="Yazılım geliştiriyorum." data-en="I build software.">Yazılım geliştiriyorum.</h2>
+        <p class="hero__text reveal" data-lang-block="tr">
+          İstanbul merkezli bir full-stack yazılım geliştiricisiyim. Şu anda bir kurum için
+          <strong>React (TypeScript) + ASP.NET Core</strong> yığınıyla 40'tan fazla modüllü bir
+          kurumsal intranet platformunu tek başıma geliştiriyorum. <strong>C# / .NET</strong> ile
+          sağlam backend sistemleri kurmayı, <strong>React &amp; TypeScript</strong> ile akıcı
+          arayüzler tasarlamayı ve <strong>MS SQL</strong> üzerinde temiz veri modelleri
+          kurgulamayı seviyorum.
+        </p>
+        <p class="hero__text" data-lang-block="en" style="display:none">
+          I'm a full-stack software developer based in Istanbul. I'm currently building a corporate
+          intranet platform with 40+ modules single-handedly, using <strong>React (TypeScript) +
+          ASP.NET Core</strong>. I love building solid backend systems with <strong>C# / .NET</strong>,
+          crafting smooth interfaces with <strong>React &amp; TypeScript</strong>, and designing clean
+          data models on <strong>MS SQL</strong>.
+        </p>
+        <div class="hero__actions reveal">
+          <a href="#projects" class="btn btn--solid" data-tr="Projelerimi Gör" data-en="View My Work">Projelerimi Gör</a>
+          <a href="https://github.com/kenissha" target="_blank" rel="noreferrer noopener" class="btn btn--ghost" data-tr="GitHub'ım" data-en="My GitHub">GitHub'ım</a>
+        </div>
+      </div>
+      <div class="hero__photo reveal">
+        <span class="hero__photo-corner hero__photo-corner--tl" aria-hidden="true"></span>
+        <div class="hero__photo-frame">
+          <img src="assets/rifat.jpg" alt="Rıfat Öztürk" width="900" height="1194" />
+          <span class="hero__photo-tag">Rıfat Öztürk</span>
+        </div>
+        <span class="hero__photo-corner hero__photo-corner--br" aria-hidden="true"></span>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <h2 class="section__title"><span class="num">01.</span> <span data-tr="Hakkımda" data-en="About Me">Hakkımda</span></h2>
+      <div class="about">
+        <div class="about__text">
+          <div data-lang-block="tr">
+            <p>
+              Merhaba! Ben Rıfat, İstanbul'da yaşayan bir full-stack yazılım geliştiricisiyim. Şu anda
+              bir kurumsal kuruluş için <strong>React (TypeScript) + ASP.NET Core 8 + MS SQL Server</strong>
+              yığınıyla, insan kaynakları süreçlerinden form/onay iş akışlarına, sınav-anket sistemlerinden
+              canlı ERP entegrasyonlu finansal raporlamaya kadar <strong>40'tan fazla modül</strong> içeren
+              bir kurum içi (intranet) platformunu <strong>tek başıma</strong> tasarlayıp geliştiriyorum.
+            </p>
+            <p>
+              Bu projede sadece kod yazmıyorum: birimlerle görüşüp <strong>ihtiyaç analizini</strong> çıkarıyor,
+              mimariyi kurguluyor, <strong>test ortamlarını</strong> hazırlayıp senaryoları doğruluyor,
+              uygulamayı <strong>Windows Server / IIS</strong> üzerinde canlıya alıyor ve sistemin
+              <strong>bakımını</strong> sürdürüyorum — yani ürünün analizinden yayınına kadar tüm döngüsünü
+              tek başıma yönetiyorum.
+            </p>
+            <p>
+              Bunun yanında Sakarya Teknokent'in <strong>G-START Girişim Hızlandırma Programı</strong>
+              kapsamında mentor-mentee süreçlerini dijitalleştiren <strong>G-Mentor</strong>'u ve
+              İstanbul'daki İSPARK otoparklarını canlı harita üzerinde gösteren bir web uygulamasını
+              geliştirdim. Serbest zamanlarımda da mobil tarafta birkaç App Store uygulamasında
+              geliştirici olarak yer aldım.
+            </p>
+            <p>Kod yazarken temiz mimari, ölçeklenebilirlik ve gerçek kullanıcı sorunlarını çözmeye odaklanıyorum. Sık kullandığım teknolojilerden bazıları:</p>
+          </div>
+          <div data-lang-block="en" style="display:none">
+            <p>
+              Hi! I'm Rıfat, a full-stack software developer based in Istanbul. I'm currently designing
+              and building a corporate in-house (intranet) platform <strong>single-handedly</strong> for
+              an organization, using <strong>React (TypeScript) + ASP.NET Core 8 + MS SQL Server</strong>,
+              covering everything from HR workflows and approval processes to exam/survey systems and
+              financial reporting with a live ERP integration — <strong>40+ modules</strong> in total.
+            </p>
+            <p>
+              On this project I don't just write code: I meet with departments to gather
+              <strong>requirements</strong>, design the architecture, set up <strong>test environments</strong>
+              and validate scenarios, deploy the application to production on <strong>Windows Server / IIS</strong>,
+              and keep the system <strong>maintained</strong> — owning the entire lifecycle from analysis
+              to release on my own.
+            </p>
+            <p>
+              Alongside that, I built <strong>G-Mentor</strong>, a platform digitizing mentor-mentee
+              processes for Sakarya Teknokent's <strong>G-START Startup Acceleration Program</strong>,
+              and a web app visualizing İSPARK parking lot availability on a live map across Istanbul.
+              In my spare time I've also worked as a developer on a few mobile apps published on the App Store.
+            </p>
+            <p>I focus on clean architecture, scalability and solving real user problems. Some of the technologies I use most:</p>
+          </div>
+          <ul class="skills-grid">
+            <li>C# / .NET</li>
+            <li>ASP.NET Core</li>
+            <li>Entity Framework Core</li>
+            <li>React</li>
+            <li>TypeScript</li>
+            <li>JavaScript</li>
+            <li>MS SQL Server</li>
+            <li>SignalR</li>
+            <li>REST API / Swagger</li>
+            <li>Active Directory (LDAP)</li>
+            <li>Windows Server / IIS</li>
+            <li>Redis</li>
+            <li>Postman</li>
+            <li>Sentry / NLog</li>
+            <li>Git &amp; GitHub</li>
+            <li>Tailwind CSS</li>
+          </ul>
+        </div>
+        <div class="about__visual">
+          <div class="code-window">
+            <div class="code-window__bar">
+              <span class="dot dot--red"></span><span class="dot dot--yellow"></span><span class="dot dot--green"></span>
+              <span class="code-window__title">developer.cs</span>
+            </div>
+            <pre class="code-window__body"><code><span class="tok-kw">public class</span> <span class="tok-cls">Developer</span>
+{
+    <span class="tok-kw">public string</span> Name = <span class="tok-str">"Rıfat Öztürk"</span>;
+    <span class="tok-kw">public string</span> Location = <span class="tok-str">"İstanbul, TR"</span>;
+    <span class="tok-kw">public string</span>[] Stack =
+    {
+        <span class="tok-str">"C#"</span>, <span class="tok-str">"ASP.NET Core"</span>, <span class="tok-str">"React"</span>,
+        <span class="tok-str">"TypeScript"</span>, <span class="tok-str">"MS SQL"</span>, <span class="tok-str">"SignalR"</span>
+    };
+
+    <span class="tok-kw">public bool</span> IsOpenToWork => <span class="tok-kw">true</span>;
+}</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Focus / What I do -->
+    <section class="section" id="focus">
+      <h2 class="section__title"><span class="num">02.</span> <span data-tr="Uzmanlık Alanlarım" data-en="What I Do">Uzmanlık Alanlarım</span></h2>
+      <div class="focus-grid">
+        <article class="focus-card">
+          <div class="focus-card__icon">
+            <svg viewBox="0 0 24 24" width="28" height="28"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M4 6h16M4 12h16M4 18h10"/></svg>
+          </div>
+          <h3 data-tr="Backend Geliştirme" data-en="Backend Development">Backend Geliştirme</h3>
+          <p data-tr="C#, ASP.NET Core ve Entity Framework Core ile ölçeklenebilir API'ler, iş mantığı katmanları ve MS SQL Server üzerinde veritabanı tasarımı." data-en="Scalable APIs, business logic layers and database design on MS SQL Server with C#, ASP.NET Core and Entity Framework Core.">C#, ASP.NET Core ve Entity Framework Core ile ölçeklenebilir API'ler, iş mantığı katmanları ve MS SQL Server üzerinde veritabanı tasarımı.</p>
+        </article>
+        <article class="focus-card">
+          <div class="focus-card__icon">
+            <svg viewBox="0 0 24 24" width="28" height="28"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M3 4h18v13H3zM8 21h8M12 17v4"/></svg>
+          </div>
+          <h3 data-tr="Frontend Geliştirme" data-en="Frontend Development">Frontend Geliştirme</h3>
+          <p data-tr="React, TypeScript ve Tailwind CSS ile hızlı, erişilebilir ve duyarlı (responsive) kullanıcı arayüzleri." data-en="Fast, accessible and responsive user interfaces with React, TypeScript and Tailwind CSS.">React, TypeScript ve Tailwind CSS ile hızlı, erişilebilir ve duyarlı (responsive) kullanıcı arayüzleri.</p>
+        </article>
+        <article class="focus-card">
+          <div class="focus-card__icon">
+            <svg viewBox="0 0 24 24" width="28" height="28"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M12 3c4.4 0 8 1.1 8 2.5S16.4 8 12 8s-8-1.1-8-2.5S7.6 3 12 3ZM4 5.5V18c0 1.4 3.6 2.5 8 2.5s8-1.1 8-2.5V5.5M4 11.75C4 13.15 7.6 14.25 12 14.25s8-1.1 8-2.5"/></svg>
+          </div>
+          <h3 data-tr="Sistem Entegrasyonu" data-en="System Integration">Sistem Entegrasyonu</h3>
+          <p data-tr="Active Directory (LDAP) ile kurumsal kimlik doğrulama, canlı ERP entegrasyonu ve SignalR ile gerçek zamanlı bildirimler." data-en="Enterprise authentication with Active Directory (LDAP), live ERP integration and real-time notifications with SignalR.">Active Directory (LDAP) ile kurumsal kimlik doğrulama, canlı ERP entegrasyonu ve SignalR ile gerçek zamanlı bildirimler.</p>
+        </article>
+        <article class="focus-card">
+          <div class="focus-card__icon">
+            <svg viewBox="0 0 24 24" width="28" height="28"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M4 5h16v10H4zM4 19h16M9 15v4M15 15v4"/></svg>
+          </div>
+          <h3 data-tr="DevOps &amp; Yayına Alma" data-en="DevOps &amp; Deployment">DevOps &amp; Yayına Alma</h3>
+          <p data-tr="Windows Server / IIS üzerinde uygulamayı canlıya alma, Development / Test / Production olmak üzere ayrı ortam yapılandırmaları ve Git ile sürüm yönetimi." data-en="Deploying applications to production on Windows Server / IIS, configuring separate Development / Test / Production environments, and version management with Git.">Windows Server / IIS üzerinde uygulamayı canlıya alma, Development / Test / Production olmak üzere ayrı ortam yapılandırmaları ve Git ile sürüm yönetimi.</p>
+        </article>
+        <article class="focus-card">
+          <div class="focus-card__icon">
+            <svg viewBox="0 0 24 24" width="28" height="28"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>
+          </div>
+          <h3 data-tr="İş Analizi &amp; Süreç Tasarımı" data-en="Business Analysis &amp; Process Design">İş Analizi &amp; Süreç Tasarımı</h3>
+          <p data-tr="Kurum birimleriyle görüşerek ihtiyaçları toplama, kurumsal iş akışlarını (izin, masraf, avans, onay zincirleri) analiz edip yazılım süreçlerine dönüştürme." data-en="Gathering requirements by working with company units, analyzing corporate workflows (leave, expense, advance, approval chains) and turning them into software processes.">Kurum birimleriyle görüşerek ihtiyaçları toplama, kurumsal iş akışlarını (izin, masraf, avans, onay zincirleri) analiz edip yazılım süreçlerine dönüştürme.</p>
+        </article>
+        <article class="focus-card">
+          <div class="focus-card__icon">
+            <svg viewBox="0 0 24 24" width="28" height="28"><path fill="none" stroke="currentColor" stroke-width="1.6" d="m5 12 4 4L19 6M3 20h18"/></svg>
+          </div>
+          <h3 data-tr="Test &amp; Bakım" data-en="Testing &amp; Maintenance">Test &amp; Bakım</h3>
+          <p data-tr="Test ortamı kurulumu ve uçtan uca senaryo testleri, Postman ile API doğrulama, Sentry ile hata izleme, NLog ile loglama ve canlı sistemin sürekli bakımı." data-en="Setting up test environments and running end-to-end scenario tests, API verification with Postman, error tracking with Sentry, logging with NLog, and ongoing maintenance of the live system.">Test ortamı kurulumu ve uçtan uca senaryo testleri, Postman ile API doğrulama, Sentry ile hata izleme, NLog ile loglama ve canlı sistemin sürekli bakımı.</p>
+        </article>
+        <article class="focus-card">
+          <div class="focus-card__icon">
+            <svg viewBox="0 0 24 24" width="28" height="28"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M7 4h10v16l-5-3-5 3V4Z"/></svg>
+          </div>
+          <h3 data-tr="Mobil &amp; Yan Projeler" data-en="Mobile &amp; Side Projects">Mobil &amp; Yan Projeler</h3>
+          <p data-tr="App Store'da yayında olan mobil uygulamalarda geliştirici olarak yer aldım; oyun geliştirme (Unity/ShaderLab) ile de pratik yapıyorum." data-en="I've worked as a developer on mobile apps published on the App Store, and I practice game development with Unity/ShaderLab.">App Store'da yayında olan mobil uygulamalarda geliştirici olarak yer aldım; oyun geliştirme (Unity/ShaderLab) ile de pratik yapıyorum.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <h2 class="section__title"><span class="num">03.</span> <span data-tr="Projelerim" data-en="My Projects">Projelerim</span></h2>
+      <div class="projects">
+
+        <article class="project project--featured reveal">
+          <div class="project__meta">
+            <p class="project__label" data-tr="Öne Çıkan Proje · Kurumsal" data-en="Featured Project · Corporate">Öne Çıkan Proje · Kurumsal</p>
+            <h3 class="project__title" data-tr="Kurumsal İntranet &amp; Finansal Raporlama Platformu" data-en="Corporate Intranet &amp; Financial Reporting Platform">Kurumsal İntranet &amp; Finansal Raporlama Platformu</h3>
+            <div class="project__badges">
+              <span class="project__badge" data-tr="10 ay · devam ediyor" data-en="10 months · ongoing">10 ay · devam ediyor</span>
+              <span class="project__badge">Solo Full-Stack</span>
+              <span class="project__badge" data-tr="40+ modül" data-en="40+ modules">40+ modül</span>
+              <span class="project__badge" data-tr="550+ commit" data-en="550+ commits">550+ commit</span>
+            </div>
+            <div data-lang-block="tr">
+              <div class="project__desc">
+                <p>Bir kurumsal kuruluş için sıfırdan tasarlayıp <strong>tek başıma</strong> geliştirdiğim,
+                kurum içi (intranet) bir platform. İnsan kaynakları, form/onay iş akışları, belge yönetimi,
+                sınav ve anket sistemleri, görev takibi ve canlı <strong>Logo ERP</strong> entegrasyonuyla
+                üretilen finansal (nakit akım, bilanço, gelir tablosu) dashboard'larını tek çatı altında topluyor.</p>
+                <p>Active Directory (LDAP) entegre kurumsal giriş, 20+ role dayalı yetkilendirme, SignalR ile
+                gerçek zamanlı bildirimler ve kişi/rapor bazlı erişim kontrolü gibi kurumsal ölçekli
+                problemleri uçtan uca çözdüm.</p>
+              </div>
+            </div>
+            <div data-lang-block="en" style="display:none">
+              <div class="project__desc">
+                <p>An in-house (intranet) platform I designed from scratch and built <strong>single-handedly</strong>
+                for a corporate organization. It brings HR, form/approval workflows, document management,
+                exam &amp; survey systems, task tracking and financial (cash flow, balance sheet, income statement)
+                dashboards powered by a live <strong>Logo ERP</strong> integration under one roof.</p>
+                <p>I solved enterprise-scale problems end-to-end: Active Directory (LDAP) integrated corporate
+                login, role-based authorization across 20+ roles, real-time notifications with SignalR, and
+                per-person/per-report access control.</p>
+              </div>
+            </div>
+            <ul class="project__tags">
+              <li>React</li><li>TypeScript</li><li>ASP.NET Core 8</li><li>MS SQL Server</li><li>SignalR</li><li>Active Directory</li><li>Windows Server / IIS</li><li>Redis</li>
+            </ul>
+            <div class="project__links">
+              <span class="project__private">
+                <svg viewBox="0 0 24 24" width="15" height="15"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M6 10V7a6 6 0 0 1 12 0v3M5 10h14v10H5V10Z"/></svg>
+                <span data-tr="" data-en="Source code and live access can't be shared due to corporate data"></span>
+              </span>
+            </div>
+          </div>
+          <div class="project__visual">
+            <span class="project__visual-glyph">🏢</span>
+          </div>
+        </article>
+
+        <article class="project project--featured reveal">
+          <div class="project__meta">
+            <p class="project__label" data-tr="Öne Çıkan Proje · Mar 2025 – Ağu 2025" data-en="Featured Project · Mar 2025 – Aug 2025">Öne Çıkan Proje · Mar 2025 – Ağu 2025</p>
+            <h3 class="project__title" data-tr="G-Mentor — Mentor-Mentee Takip Sistemi" data-en="G-Mentor — Mentor-Mentee Tracking System">G-Mentor — Mentor-Mentee Takip Sistemi</h3>
+            <div data-lang-block="tr">
+              <div class="project__desc">
+                <p>Sakarya Teknokent'in <strong>G-START Girişim Hızlandırma Programı</strong> kapsamında
+                geliştirdiğim, mentor ve mentee'ler arasındaki etkileşimi kolaylaştıran bir web platformu.
+                Mentorlar menteelerin faaliyetlerini takip edip toplantı planlayabilir ve not bırakabilirken;
+                menteeler kendi girişimlerini sisteme tanıtıp süreci yönetebiliyor.</p>
+              </div>
+            </div>
+            <div data-lang-block="en" style="display:none">
+              <div class="project__desc">
+                <p>A web platform I built for Sakarya Teknokent's <strong>G-START Startup Acceleration
+                Program</strong> to streamline interaction between mentors and mentees. Mentors can track
+                mentee activity, schedule meetings and leave notes, while mentees can introduce their
+                startups and manage their own progress.</p>
+              </div>
+            </div>
+            <ul class="project__tags">
+              <li>React</li><li>TypeScript</li><li>HTML/CSS</li><li>JavaScript</li>
+            </ul>
+            <div class="project__links">
+              <span class="project__private">
+                <svg viewBox="0 0 24 24" width="15" height="15"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M6 10V7a6 6 0 0 1 12 0v3M5 10h14v10H5V10Z"/></svg>
+                <span data-tr="Depo şu an için özel (private)" data-en="Repository is currently private">Depo şu an için özel (private)</span>
+              </span>
+            </div>
+          </div>
+          <div class="project__visual">
+            <span class="project__visual-glyph">🎓</span>
+          </div>
+        </article>
+
+        <article class="project project--featured reveal">
+          <div class="project__meta">
+            <p class="project__label" data-tr="Öne Çıkan Proje" data-en="Featured Project">Öne Çıkan Proje</p>
+            <h3 class="project__title" data-tr="İSPARK Canlı Harita" data-en="İSPARK Live Map">İSPARK Canlı Harita</h3>
+            <div data-lang-block="tr">
+              <div class="project__desc">
+                <p>İstanbul'daki İSPARK otoparklarının konum ve doluluk bilgisini harita üzerinde
+                görselleştiren bir web uygulaması. Gerçek zamanlı veriyi kullanıcıya sade bir arayüzde sunar.</p>
+              </div>
+            </div>
+            <div data-lang-block="en" style="display:none">
+              <div class="project__desc">
+                <p>A web app that visualizes the location and occupancy of İSPARK parking lots across
+                Istanbul on a map, presenting real-time data through a clean interface.</p>
+              </div>
+            </div>
+            <ul class="project__tags">
+              <li>TypeScript</li><li>React</li><li data-tr="Harita API" data-en="Map API">Harita API</li>
+            </ul>
+            <div class="project__links">
+              <a href="https://ispark-canli-harita.vercel.app/" target="_blank" rel="noreferrer noopener">
+                <svg viewBox="0 0 24 24" width="18" height="18"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M10 14 20 4M20 4h-6M20 4v6M19 13v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+                <span data-tr="Canlı Demo" data-en="Live Demo">Canlı Demo</span>
+              </a>
+              <a href="https://github.com/kenissha/ispark-canli-harita" target="_blank" rel="noreferrer noopener" aria-label="GitHub deposu">
+                <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.76.12 3.05.74.8 1.18 1.83 1.18 3.09 0 4.43-2.69 5.4-5.25 5.69.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.67.8.56A10.52 10.52 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
+                <span data-tr="Kod" data-en="Code">Kod</span>
+              </a>
+            </div>
+          </div>
+          <div class="project__visual">
+            <a href="https://ispark-canli-harita.vercel.app/" target="_blank" rel="noreferrer noopener" class="project__visual-link">
+              <span class="project__visual-glyph">🗺️</span>
+            </a>
+          </div>
+        </article>
+
+        <div class="projects__more reveal">
+          <a href="https://github.com/kenissha?tab=repositories" target="_blank" rel="noreferrer noopener" class="btn btn--ghost" data-tr="GitHub'da Diğer Depolarım" data-en="More Repos on GitHub">GitHub'da Diğer Depolarım</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mobile Apps -->
+    <section class="section" id="apps">
+      <h2 class="section__title"><span class="num">04.</span> <span data-tr="Mobil Uygulamalar" data-en="Mobile Apps">Mobil Uygulamalar</span></h2>
+      <p class="apps-note" data-tr="App Store'da yayında olan, geliştirici olarak yer aldığım mobil uygulamalar:" data-en="Mobile apps published on the App Store that I worked on as a developer:">App Store'da yayında olan, geliştirici olarak yer aldığım mobil uygulamalar:</p>
+      <div class="apps-grid">
+        <article class="app-card reveal">
+          <img class="app-card__icon" src="assets/apps/stampia.jpg" alt="Stampia uygulama ikonu" width="56" height="56" loading="lazy" />
+          <div class="app-card__body">
+            <div class="app-card__top">
+              <h3 class="app-card__title">Stampia<br /><span data-tr="Pul Koleksiyonu" data-en="Stamp Collection">Pul Koleksiyonu</span></h3>
+              <a href="https://apps.apple.com/tr/app/stampia-pul-koleksiyonu/id6761344221?l=tr" target="_blank" rel="noreferrer noopener" aria-label="App Store'da görüntüle">
+                <svg viewBox="0 0 24 24" width="18" height="18"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M10 14 20 4M20 4h-6M20 4v6M19 13v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+              </a>
+            </div>
+            <span class="app-card__role" data-tr="Geliştirici" data-en="Developer">Geliştirici</span>
+            <p class="app-card__desc" data-tr="Fotoğrafları tek dokunuşla retro pul tasarımına dönüştüren minimalist bir koleksiyon uygulaması." data-en="A minimalist collection app that turns photos into retro stamp designs with a single tap.">Fotoğrafları tek dokunuşla retro pul tasarımına dönüştüren minimalist bir koleksiyon uygulaması.</p>
+          </div>
+        </article>
+
+        <article class="app-card reveal">
+          <img class="app-card__icon" src="assets/apps/neharcamisim.jpg" alt="Ne Harcamışım uygulama ikonu" width="56" height="56" loading="lazy" />
+          <div class="app-card__body">
+            <div class="app-card__top">
+              <h3 class="app-card__title">Ne Harcamışım<br /><span data-tr="Bütçe Takibi" data-en="Budget Tracking">Bütçe Takibi</span></h3>
+              <a href="https://apps.apple.com/tr/app/ne-harcam%C4%B1%C5%9F%C4%B1m-b%C3%BCt%C3%A7e-takibi/id6776977621?l=tr" target="_blank" rel="noreferrer noopener" aria-label="App Store'da görüntüle">
+                <svg viewBox="0 0 24 24" width="18" height="18"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M10 14 20 4M20 4h-6M20 4v6M19 13v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+              </a>
+            </div>
+            <span class="app-card__role" data-tr="Geliştirici" data-en="Developer">Geliştirici</span>
+            <p class="app-card__desc" data-tr="Günlük harcamaları angaryaya dönüştürmeden takip etmeyi sağlayan, minimalist ve tamamen yerel çalışan bütçe uygulaması." data-en="A minimalist, fully local budget app that lets you track daily expenses without it feeling like a chore.">Günlük harcamaları angaryaya dönüştürmeden takip etmeyi sağlayan, minimalist ve tamamen yerel çalışan bütçe uygulaması.</p>
+          </div>
+        </article>
+
+        <article class="app-card reveal">
+          <img class="app-card__icon" src="assets/apps/tinyplanet.jpg" alt="Tiny Planet uygulama ikonu" width="56" height="56" loading="lazy" />
+          <div class="app-card__body">
+            <div class="app-card__top">
+              <h3 class="app-card__title">Tiny Planet<br />Endless Run</h3>
+              <a href="https://apps.apple.com/tr/app/tiny-planet-endless-run/id6787504628?l=tr" target="_blank" rel="noreferrer noopener" aria-label="App Store'da görüntüle">
+                <svg viewBox="0 0 24 24" width="18" height="18"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M10 14 20 4M20 4h-6M20 4v6M19 13v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+              </a>
+            </div>
+            <span class="app-card__role" data-tr="Geliştirici" data-en="Developer">Geliştirici</span>
+            <p class="app-card__desc" data-tr="Küçük bir gezegenin etrafında koşarak reflekslerini test ettiğin, canlı renkli bir sonsuz koşu oyunu." data-en="A vibrant endless runner where you test your reflexes racing around a tiny planet.">Küçük bir gezegenin etrafında koşarak reflekslerini test ettiğin, canlı renkli bir sonsuz koşu oyunu.</p>
+          </div>
+        </article>
+
+        <article class="app-card reveal">
+          <img class="app-card__icon" src="assets/apps/orbyn.jpg" alt="Orbyn uygulama ikonu" width="56" height="56" loading="lazy" />
+          <div class="app-card__body">
+            <div class="app-card__top">
+              <h3 class="app-card__title">Orbyn</h3>
+              <a href="https://apps.apple.com/tr/app/orbyn/id6787100440?l=tr" target="_blank" rel="noreferrer noopener" aria-label="App Store'da görüntüle">
+                <svg viewBox="0 0 24 24" width="18" height="18"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M10 14 20 4M20 4h-6M20 4v6M19 13v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+              </a>
+            </div>
+            <span class="app-card__role" data-tr="Geliştirici" data-en="Developer">Geliştirici</span>
+            <p class="app-card__desc" data-tr="Neon bir evrende akıcı ve bağımlılık yapan minimalist bir arcade deneyimi sunan refleks oyunu." data-en="A reflex game offering a fluid, addictive minimalist arcade experience in a neon universe.">Neon bir evrende akıcı ve bağımlılık yapan minimalist bir arcade deneyimi sunan refleks oyunu.</p>
+          </div>
+        </article>
+
+        <article class="app-card reveal">
+          <img class="app-card__icon" src="assets/apps/nosey.jpg" alt="Nosey uygulama ikonu" width="56" height="56" loading="lazy" />
+          <div class="app-card__body">
+            <div class="app-card__top">
+              <h3 class="app-card__title">Nosey<br /><span data-tr="Minik Dostunu Keşfet" data-en="Discover Your Little Friend">Minik Dostunu Keşfet</span></h3>
+              <a href="https://apps.apple.com/tr/app/nosey-minik-dostunu-ke%C5%9Ffet/id6784579614?l=tr" target="_blank" rel="noreferrer noopener" aria-label="App Store'da görüntüle">
+                <svg viewBox="0 0 24 24" width="18" height="18"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M10 14 20 4M20 4h-6M20 4v6M19 13v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+              </a>
+            </div>
+            <span class="app-card__role" data-tr="Geliştirici" data-en="Developer">Geliştirici</span>
+            <p class="app-card__desc" data-tr="Radar ile çevrendeki sevimli dostları bulup fotoğraflayarak kendi koleksiyonunu oluşturduğun bir keşif uygulaması." data-en="A discovery app where you use radar to find cute nearby creatures, photograph them and build your own collection.">Radar ile çevrendeki sevimli dostları bulup fotoğraflayarak kendi koleksiyonunu oluşturduğun bir keşif uygulaması.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section--contact" id="contact">
+      <p class="contact__pretitle reveal" data-tr="05. Bir sonraki adım" data-en="05. Next step">05. Bir sonraki adım</p>
+      <h2 class="contact__title reveal" data-tr="İletişime Geçelim" data-en="Let's Talk">İletişime Geçelim</h2>
+      <p class="contact__text reveal" data-tr="Yeni bir proje, iş birliği fikri ya da sadece merhaba demek için bana ulaşabilirsin. Mesajlarına elimden geldiğince hızlı dönüş yapmaya çalışırım." data-en="Feel free to reach out for a new project, a collaboration idea, or just to say hi. I try to reply as quickly as I can.">
+        Yeni bir proje, iş birliği fikri ya da sadece merhaba demek için bana ulaşabilirsin.
+        Mesajlarına elimden geldiğince hızlı dönüş yapmaya çalışırım.
+      </p>
+      <a class="btn btn--solid btn--big reveal" href="mailto:rifatozturk061@gmail.com" data-tr="Merhaba De" data-en="Say Hello">Merhaba De</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__socials">
+      <a href="https://github.com/kenissha" target="_blank" rel="noreferrer noopener" aria-label="GitHub">
+        <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.76.12 3.05.74.8 1.18 1.83 1.18 3.09 0 4.43-2.69 5.4-5.25 5.69.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.67.8.56A10.52 10.52 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
+      </a>
+      <a href="https://www.linkedin.com/in/rifatozturk061/" target="_blank" rel="noreferrer noopener" aria-label="LinkedIn">
+        <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg>
+      </a>
+      <a href="mailto:rifatozturk061@gmail.com" aria-label="E-posta">
+        <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M2 5.5A2.5 2.5 0 0 1 4.5 3h15A2.5 2.5 0 0 1 22 5.5v13a2.5 2.5 0 0 1-2.5 2.5h-15A2.5 2.5 0 0 1 2 18.5v-13Zm2.2-.3 7.3 6.15a.75.75 0 0 0 .96 0L19.8 5.2a.6.6 0 0 0-.4-.7H4.6a.6.6 0 0 0-.4.7Z"/></svg>
+      </a>
+    </div>
+    <p class="footer__text"><span data-tr="Tasarlayan &amp; kodlayan" data-en="Designed &amp; built by">Tasarlayan &amp; kodlayan</span> <span>Rıfat Öztürk</span> — <span id="year"></span></p>
+  </footer>
+
+  <button id="toTop" class="to-top" aria-label="Yukarı çık">
+    <svg viewBox="0 0 24 24" width="18" height="18"><path fill="none" stroke="currentColor" stroke-width="2" d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
